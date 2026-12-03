@@ -2,7 +2,7 @@
 
 这套案例主要用于校准专利撰写 AI 辅助系统，也可供刚入行的专利代理师练习。
 
-[浏览 17 案的 14 阶段正文](stages/README.md) · [下载固定版 v0.1.0-rc.3 ZIP](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-r5.zip) · [用 TC-001 试做](#先做一案) · [按主题选案例](#17-个案例)
+[浏览 17 案的 14 阶段正文](stages/README.md) · [下载固定版 v0.1.0-rc.3 ZIP](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-r5.zip) · [查对比专利](prior-art/README.md) · [用 TC-001 试做](#先做一案) · [按主题选案例](#17-个案例)
 
 按案号查看阶段 01 至 14 的正文和待核事项。阶段 07、12 分别提供说明书和摘要。下载后先解压，再打开解压目录的 `README.md`，通过 `stages/` 浏览阶段正文，或在 `cases/` 查看题面和四份候选文书。
 
