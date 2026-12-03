@@ -1,0 +1,11 @@
+# 对比专利原件下载
+
+[下载 114 份对比专利原件 ZIP](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-prior-art-pdfs.zip) · [返回 17 案索引](README.md) · [文件清单](patent-pdfs.csv)
+
+该包覆盖索引中已取得并核对公开号或公告号的 86 份欧洲专利、28 份美国专利，涉及 16 个案例。解压后，按公开或公告号在 `PDF/` 中查找。分案索引以「PDF 已收录」标明对应条目。其他条目可通过各自来源页继续查阅。
+
+## 来源与使用
+
+欧洲专利 PDF 来自欧洲专利局公布系统。美国专利 PDF 来自美国专利商标局或其公开公报的镜像。每份文件的来源、页数和 SHA-256 见随附清单。
+
+第三方专利 PDF 适用来源方的权利声明。CC BY 4.0 适用于本库原创内容。 [欧洲专利局使用条款](https://www.epo.org/en/terms-of-use/terms-and-conditions-use-website-european-patent-office) · [美国专利商标局使用条款](https://www.uspto.gov/terms-use-uspto-website)
