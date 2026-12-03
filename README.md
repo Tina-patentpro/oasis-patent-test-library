@@ -2,11 +2,11 @@
 
 这套案例主要用于校准专利撰写 AI 辅助系统，也可供刚入行的专利代理师练习。
 
-[用 TC-001 试做](#先做一案) · [浏览 17 案](#17-个案例) · [下载固定版 v0.1.0-rc.2 ZIP](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.2/oasis-patent-test-library-v0.1.0-rc.2.zip)
+[浏览 17 案的 14 阶段正文](stages/README.md) · [下载固定版 v0.1.0-rc.3 ZIP](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-r5.zip) · [用 TC-001 试做](#先做一案) · [按主题选案例](#17-个案例)
 
-下载后先解压 ZIP，再打开解压目录中的 `README.md`。按案号查阅题面和四份正文，也可直接在 `cases/` 下按案号找文件。交底模板见[在线试做](#先做一案)。
+按案号查看阶段 01 至 14 的正文和待核事项。阶段 07、12 分别提供说明书和摘要。下载后先解压，再打开解压目录的 `README.md`，通过 `stages/` 浏览阶段正文，或在 `cases/` 查看题面和四份候选文书。
 
-打开题面就能开始，无需安装。本版每案有一份题面及技术交底、权利要求书、说明书和摘要四份公开复审候选正文。
+[历史发布 v0.1.0-rc.2](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.2) 可用于查阅此前的题面与四份候选文书。
 
 ## 开源目的
 
@@ -84,7 +84,7 @@
 
 ## 许可与使用范围
 
-本仓题面及本库正文采用 [CC BY 4.0](LICENSE)。复用时请注明「绿洲专利案例测试集（Tina-patentpro）」、提供项目和许可证链接，并标明所作修改。各案例链接的外部资料遵循其各自的权利声明。
+本仓题面及本库正文采用 [CC BY 4.0](LICENSE)。复用时请注明「绿洲专利案例测试集（Tina-patentpro）」、提供项目和许可证链接，并标明所作修改。公开引证的第三方文献、图表及其他来源材料适用其各自权利声明。
 
 ## 反馈
 
