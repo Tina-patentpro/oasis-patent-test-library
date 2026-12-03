@@ -1,6 +1,6 @@
 # 17 案对比专利索引
 
-[下载对比专利原件 ZIP（114 份）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-prior-art-pdfs.zip) · [收录范围与文件清单](PDF.md)
+[下载对比专利原件 ZIP（114 份）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-prior-art-pdfs.zip) · [收录范围与文件清单](PDF.md) · [TC-014 的 2 份 PDF](TC-014.md)
 
 按案号查看公开号或公告号、名称、来源链接，以及各检索方向的相关性判断和入选情况。点击公开号进入来源页，点击方向代码定位 rc.3 对应条目及其判断依据。
 
@@ -23,7 +23,7 @@
 | [TC-011](TC-011.md) | 医药化合物专利的文献核对 | 69 | 42 | 4 |
 | [TC-012](TC-012.md) | 曲轴用非调质钢 | 51 | 40 | 9 |
 | [TC-013](TC-013.md) | 面内取向鳞片碳导热膜 | 65 | 36 | 4 |
-| [TC-014](TC-014.md) | 双编码器语义增强上下文模型 | 52 | 30 | 0 |
+| [TC-014](TC-014.md) | 双编码器语义增强上下文模型 | 52 | 30 | 2 |
 | [TC-015](TC-015.md) | 树索引兄弟叶节点局部压缩 | 54 | 37 | 6 |
 | [TC-016](TC-016.md) | 相对波束方向范围信令 | 69 | 40 | 10 |
 | [TC-017](TC-017.md) | 点云分组帧间预测译码 | 74 | 34 | 6 |
