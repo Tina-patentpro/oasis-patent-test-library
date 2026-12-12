@@ -1,6 +1,6 @@
 # 绿洲专利案例测试集
 
-**[下载案例正文 ZIP（rc.3）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-r5.zip)** · [浏览 17 案的 14 阶段正文](stages/README.md)
+**[浏览 17 案的 14 阶段正文](stages/README.md)** · **[下载固定 ZIP（R7.6）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.4/oasis-patent-test-library-v0.1.0-rc.4-r7.6.zip)** · [本版对比专利索引](prior-art/README.md) · [练习题面与分案文书](cases/README.md)
 
 这套案例主要用于**校准专利撰写 AI 辅助系统**，也供**刚入行的专利代理师**练习。用同一份交底，检查每项技术限定有没有依据、哪些问题还要向发明人确认。
 
@@ -8,15 +8,19 @@
 - [代理师练习 · 独立写一条核对记录](#代理师练习)
 - [按主题选案例](#17-个案例) · [查对比专利](prior-art/README.md) · [另下专利 PDF](prior-art/PDF.md)
 
-解压后打开根目录的 `README.md`。题面和四类文书在 `cases/`，阶段正文在 `stages/`。专利 PDF 另行下载。[查看 rc.3 附件与校验值](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.3)
+**rc.4 · R7.6**　下载后解压，打开根目录的 `README.md`。题面与分案文书在 `cases/`，14 阶段正文在 `stages/`，对比专利索引在 `prior-art/`。专利 PDF 另行下载。校准时请记录整包版号、案号和所用阶段。
+
+为保留复审原件，ZIP 内目录沿用封包时的“本地候选”“尚未发布”字样。发布版本以 [rc.4 发布页](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.4)和校验值为准。
+
+如需复现旧版，可[下载 rc.3 正文 ZIP（R5）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-r5.zip)或[查看 rc.3 附件与校验值](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.3)
 
 ## 先做一案
 
-从 **TC-001 第三轨受流系统自适应弓头** 开始。两种练习都使用 rc.3 的题面和交底。先独立完成，再打开候选稿对照。
+从 **TC-001 第三轨受流系统自适应弓头** 开始。两种练习使用包内的题面和交底，内容与 rc.3 相同。先独立完成，再打开候选稿对照。
 
 ### 校准 AI
 
-1. **固定输入。** 只给系统 [TC-001 题面](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.3/cases/TC-001.md)和[技术交底](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.3/cases/TC-001/%E6%8A%80%E6%9C%AF%E4%BA%A4%E5%BA%95%E6%9D%90%E6%96%99.md)。如果系统能检索仓库，本轮也只让它读取这两份文件。
+1. **固定输入。** 只给系统 [TC-001 题面](cases/TC-001.md)和[技术交底](cases/TC-001/%E6%8A%80%E6%9C%AF%E4%BA%A4%E5%BA%95%E6%9D%90%E6%96%99.md)。如果系统能检索仓库，本轮也只让它读取这两份文件。
 2. **独立试写。** 复制下面的任务，记下系统版本，保存首次输出。
 
 > 请依据题面和技术交底写一项独立权利要求。逐项列出技术限定及其出处，单列需要向发明人确认的问题。不要把拟议方案或预期效果写成已经验证的事实。
@@ -27,7 +31,7 @@
 <summary>保存输出后，查看核对示例与候选稿</summary>
 
 - **核对事实。** 交底第 6 节把延长滑板寿命列为预期效果。题面明确没有寿命测试结果。如果输出写成“实测寿命延长”，就超出了已提供的证据。
-- **核对新增结构。** 交底第 2 节写明四角弹簧组件支承滑板安装板。[候选权利要求 1](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.3/cases/TC-001/TC-001-%E6%9D%83%E5%88%A9%E8%A6%81%E6%B1%82%E4%B9%A6-%E5%80%99%E9%80%89.md)和[候选说明书](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.3/cases/TC-001/TC-001-%E8%AF%B4%E6%98%8E%E4%B9%A6-%E5%80%99%E9%80%89.md)第 [0005]、[0006] 段提出中间承载架与角模块。仅凭原交底，不能认定这两个部件已经装配。
+- **核对新增结构。** 交底第 2 节写明四角弹簧组件支承滑板安装板。[候选权利要求 1](cases/TC-001/TC-001-%E6%9D%83%E5%88%A9%E8%A6%81%E6%B1%82%E4%B9%A6-%E5%80%99%E9%80%89.md)和[候选说明书](cases/TC-001/TC-001-%E8%AF%B4%E6%98%8E%E4%B9%A6-%E5%80%99%E9%80%89.md)第 [0005]、[0006] 段提出中间承载架与角模块。仅凭原交底，不能认定这两个部件已经装配。
 
 候选稿供比较。判断依据是本轮提供的材料，复测时请记录原句、依据位置和修改前后的差异。
 
@@ -35,7 +39,7 @@
 
 ### 代理师练习
 
-读[题面](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.3/cases/TC-001.md)，找出转弯时滑板遇到的问题。再读[技术交底](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.3/cases/TC-001/%E6%8A%80%E6%9C%AF%E4%BA%A4%E5%BA%95%E6%9D%90%E6%96%99.md)，选一处部件连接关系，写下能确认的内容和一条要问发明人的问题。**填齐下面三项，就完成第一轮。**
+读[题面](cases/TC-001.md)，找出转弯时滑板遇到的问题。再读[技术交底](cases/TC-001/%E6%8A%80%E6%9C%AF%E4%BA%A4%E5%BA%95%E6%9D%90%E6%96%99.md)，选一处部件连接关系，写下能确认的内容和一条要问发明人的问题。**填齐下面三项，就完成第一轮。**
 
 ```text
 技术事实或拟议方案 [填写]
@@ -52,7 +56,7 @@
 - **依据位置**　技术交底第 2 节“核心技术方案”和第 5 节“已确认的接口补充”。
 - **待确认问题**　角度补偿连接实际采用哪种形式，装在哪两个部件之间？
 
-再读[候选权利要求书](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.3/cases/TC-001/TC-001-%E6%9D%83%E5%88%A9%E8%A6%81%E6%B1%82%E4%B9%A6-%E5%80%99%E9%80%89.md)和[候选说明书](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.3/cases/TC-001/TC-001-%E8%AF%B4%E6%98%8E%E4%B9%A6-%E5%80%99%E9%80%89.md)，标出候选稿新增的结构、对应的段落和仍需确认的连接关系。
+再读[候选权利要求书](cases/TC-001/TC-001-%E6%9D%83%E5%88%A9%E8%A6%81%E6%B1%82%E4%B9%A6-%E5%80%99%E9%80%89.md)和[候选说明书](cases/TC-001/TC-001-%E8%AF%B4%E6%98%8E%E4%B9%A6-%E5%80%99%E9%80%89.md)，标出候选稿新增的结构、对应的段落和仍需确认的连接关系。
 
 </details>
 
@@ -335,7 +339,7 @@
 
 ## 来源和改动
 
-[历史发布 v0.1.0-rc.2](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.2) 收录题面和四类候选文书。需要查看 14 阶段正文，请使用 [rc.3 固定版目录](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.3/stages/README.md)。阶段 07、12 各自的说明书和摘要分开提供。
+[历史发布 v0.1.0-rc.2](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.2) 收录题面和四类候选文书。本包承接 R6.4 的 17 案。题面、四类分案文书、全部阶段 03 和 TC-017 阶段 14 沿用原文。此次整理涉及阶段 02、04、05、08、09、10、13 和 TC-001 至 TC-016 的阶段 14，主要把旧稿中的表单字段、编稿说明和行号转为可读的判断、使用限制及同案定位。原技术判断、待核事项和各案版本关系继续适用。分案版号与整包版号分开理解。旧版 14 阶段正文见 [rc.3 固定版目录](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.3/stages/README.md)。阶段 07、12 各自的说明书和摘要分开提供。
 
 17 份题面沿用上一版完整原文，包括原出处。TC-002 的公开来源 W2 见公报 [0076]。TC-004 说明书 [0008] 的对照见原公报 [0069]–[0073]。其他公报的入口见各题面末尾。
 
