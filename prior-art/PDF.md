@@ -1,17 +1,86 @@
 # 对比专利原件下载
 
-[下载 114 份对比专利原件 ZIP](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-prior-art-pdfs.zip) · [返回 17 案索引](README.md) · [ZIP 文件清单](patent-pdfs.csv)
+[下载 114 份原件 ZIP](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-prior-art-pdfs.zip) · [17 案索引](README.md) · [按案查原件](#按案查原件)
 
-该包覆盖索引中已取得并核对公开号或公告号的 86 份欧洲专利、28 份美国专利，涉及 16 个案例。解压后，按公开或公告号在 `PDF/` 中查找。分案索引以「PDF 已收录」标明对应条目。其他条目可通过各自来源页继续查阅。
+共 **116 份**。ZIP 含 16 案的 86 份欧洲专利和 28 份美国专利，解压后按号码在 `PDF/` 查找。TC-014 的两份原件另下。
 
 ## TC-014 单件下载
 
-以下 2 份 PDF 单独下载。与 ZIP 合计 116 份，覆盖全部 17 案。
+**[US11640505B2.pdf](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/US11640505B2.pdf)** · 25 页  
+[USPTO 原件](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11640505) · [查看检索判断](TC-014.md#us11640505b2)
 
-| 公告号 | 来源 | 页数 | SHA-256 |
-| --- | --- | ---: | --- |
-| [US11640505B2](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/US11640505B2.pdf) | [USPTO 原件](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11640505) | 25 | `5fcc016a3714f9d828c6b70fa72bdcfd8445959946b70ebfc36d878a0b1a8ae7` |
-| [US11755843B2](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/US11755843B2.pdf) | [USPTO 原件](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11755843) | 34 | `fd7b5358741d332b2a324be8b8e46460bd0345c3b981c74a8591693b23e3caf4` |
+**[US11755843B2.pdf](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/US11755843B2.pdf)** · 34 页  
+[USPTO 原件](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11755843) · [查看检索判断](TC-014.md#us11755843b2)
+
+<details>
+<summary>核对两份单件的 SHA-256</summary>
+
+**US11640505B2**
+
+5fcc016a3714f9d828c6b70fa72bdcfd8445959946b70ebfc36d878a0b1a8ae7
+
+**US11755843B2**
+
+fd7b5358741d332b2a324be8b8e46460bd0345c3b981c74a8591693b23e3caf4
+
+</details>
+
+## 按案查原件
+
+点案号进入同案索引，点号码看对应判断。收录原件不改变原检索时的入选情况。全部 114 份包内文件的来源、页数和校验值见 [ZIP 文件清单（CSV）](patent-pdfs.csv)。
+
+**[TC-001 第三轨受流系统自适应弓头](TC-001.md#本案原件)**  
+包内 14 份　[EP0060189A1](TC-001.md#ep0060189a1) · [EP0297575A2](TC-001.md#ep0297575a2) · [EP0311048A1](TC-001.md#ep0311048a1) · [EP0316455B1](TC-001.md#ep0316455b1) · [EP0356834B1](TC-001.md#ep0356834b1) · [EP0439401A1](TC-001.md#ep0439401a1) · [EP0731014A1](TC-001.md#ep0731014a1) · [EP0990549B1](TC-001.md#ep0990549b1) · [EP1326760B1](TC-001.md#ep1326760b1) · [EP1489336A2](TC-001.md#ep1489336a2) · [EP3205528A1](TC-001.md#ep3205528a1) · [EP4393769A1](TC-001.md#ep4393769a1) · [EP4610092A1](TC-001.md#ep4610092a1) · [US20250026204A1](TC-001.md#us20250026204a1)
+
+**[TC-002 电气配电盘锁定装置](TC-002.md#本案原件)**  
+包内 12 份　[EP0245127A1](TC-002.md#ep0245127a1) · [EP0510985A2](TC-002.md#ep0510985a2) · [EP0665567B1](TC-002.md#ep0665567b1) · [EP0698898B1](TC-002.md#ep0698898b1) · [EP1150316A2](TC-002.md#ep1150316a2) · [EP1150316B1](TC-002.md#ep1150316b1) · [EP3322051A1](TC-002.md#ep3322051a1) · [EP3535771B1](TC-002.md#ep3535771b1) · [EP4687165A1](TC-002.md#ep4687165a1) · [US4902859A](TC-002.md#us4902859a) · [US5023469A](TC-002.md#us5023469a) · [US6069328A](TC-002.md#us6069328a)
+
+**[TC-003 多终端离线学习进度同步](TC-003.md#本案原件)**  
+包内 3 份　[EP2260410B1](TC-003.md#ep2260410b1) · [EP2685698A1](TC-003.md#ep2685698a1) · [EP4175262A1](TC-003.md#ep4175262a1)
+
+**[TC-004 镜面辅助装配变速箱壳体](TC-004.md#本案原件)**  
+包内 11 份　[EP0198134A1](TC-004.md#ep0198134a1) · [EP0884141A1](TC-004.md#ep0884141a1) · [EP0927335B1](TC-004.md#ep0927335b1) · [EP1867429A1](TC-004.md#ep1867429a1) · [US20090109662A1](TC-004.md#us20090109662a1) · [US20120170038A1](TC-004.md#us20120170038a1) · [US5636918A](TC-004.md#us5636918a) · [US6210009B1](TC-004.md#us6210009b1) · [US6233350B1](TC-004.md#us6233350b1) · [US6550926B2](TC-004.md#us6550926b2) · [US7475998B1](TC-004.md#us7475998b1)
+
+**[TC-005 电缆卡接地母线配合结构](TC-005.md#本案原件)**  
+包内 4 份　[EP0569918A1](TC-005.md#ep0569918a1) · [EP0569918B1](TC-005.md#ep0569918b1) · [EP3059808A1](TC-005.md#ep3059808a1) · [EP4693761A1](TC-005.md#ep4693761a1)
+
+**[TC-006 电气连接柜供电与通信协同](TC-006.md#本案原件)**  
+包内 5 份　[EP0484341B1](TC-006.md#ep0484341b1) · [EP1410197B1](TC-006.md#ep1410197b1) · [EP1517488A2](TC-006.md#ep1517488a2) · [EP3161920B1](TC-006.md#ep3161920b1) · [US9007087B2](TC-006.md#us9007087b2)
+
+**[TC-007 中介结构与半导体封装](TC-007.md#本案原件)**  
+包内 3 份　[EP1646081B1](TC-007.md#ep1646081b1) · [EP4474442A1](TC-007.md#ep4474442a1) · [US20230386988A1](TC-007.md#us20230386988a1)
+
+**[TC-008 缸孔喷镀覆膜与表面精加工](TC-008.md#本案原件)**  
+包内 12 份　[EP0818554A2](TC-008.md#ep0818554a2) · [EP1818530A1](TC-008.md#ep1818530a1) · [EP1820874B1](TC-008.md#ep1820874b1) · [EP1832381B1](TC-008.md#ep1832381b1) · [EP2796697A1](TC-008.md#ep2796697a1) · [EP2796698A1](TC-008.md#ep2796698a1) · [EP2796698B1](TC-008.md#ep2796698b1) · [EP2824215A1](TC-008.md#ep2824215a1) · [EP4209669B1](TC-008.md#ep4209669b1) · [US20070190272A1](TC-008.md#us20070190272a1) · [US20190017463A1](TC-008.md#us20190017463a1) · [US20200018166A1](TC-008.md#us20200018166a1)
+
+**[TC-009 二次 PWM 调制与负载短路检测](TC-009.md#本案原件)**  
+包内 7 份　[EP0981056A2](TC-009.md#ep0981056a2) · [EP2953258A2](TC-009.md#ep2953258a2) · [EP3007293A1](TC-009.md#ep3007293a1) · [EP3018678A1](TC-009.md#ep3018678a1) · [EP3062428A2](TC-009.md#ep3062428a2) · [EP4346073A1](TC-009.md#ep4346073a1) · [EP4443725A1](TC-009.md#ep4443725a1)
+
+**[TC-010 电机控制中的补偿增益限幅](TC-010.md#本案原件)**  
+包内 4 份　[EP0121575A1](TC-010.md#ep0121575a1) · [EP1903671A2](TC-010.md#ep1903671a2) · [US20140152207A1](TC-010.md#us20140152207a1) · [US9116527B2](TC-010.md#us9116527b2)
+
+**[TC-011 医药化合物专利的文献核对](TC-011.md#本案原件)**  
+包内 4 份　[EP0422543A1](TC-011.md#ep0422543a1) · [EP2407158A1](TC-011.md#ep2407158a1) · [EP2818237A1](TC-011.md#ep2818237a1) · [EP3711749A1](TC-011.md#ep3711749a1)
+
+**[TC-012 曲轴用非调质钢](TC-012.md#本案原件)**  
+包内 9 份　[EP0027165A1](TC-012.md#ep0027165a1) · [EP0027510A1](TC-012.md#ep0027510a1) · [EP0246356A1](TC-012.md#ep0246356a1) · [EP0458646B1](TC-012.md#ep0458646b1) · [EP0919636A1](TC-012.md#ep0919636a1) · [EP1211026A2](TC-012.md#ep1211026a2) · [EP1452272A1](TC-012.md#ep1452272a1) · [EP1528114B1](TC-012.md#ep1528114b1) · [US20240183016A1](TC-012.md#us20240183016a1)
+
+**[TC-013 面内取向鳞片碳导热膜](TC-013.md#本案原件)**  
+包内 4 份　[US10312174B2](TC-013.md#us10312174b2) · [US10551886B1](TC-013.md#us10551886b1) · [US12046536B2](TC-013.md#us12046536b2) · [US20260163112A1](TC-013.md#us20260163112a1)
+
+**[TC-014 双编码器语义增强上下文模型](TC-014.md#本案原件)**  
+另下 2 份　[US11640505B2](TC-014.md#us11640505b2) · [US11755843B2](TC-014.md#us11755843b2)
+
+**[TC-015 树索引兄弟叶节点局部压缩](TC-015.md#本案原件)**  
+包内 6 份　[EP0644494A1](TC-015.md#ep0644494a1) · [EP4348453B1](TC-015.md#ep4348453b1) · [US11372823B2](TC-015.md#us11372823b2) · [US20190235933A1](TC-015.md#us20190235933a1) · [US7542983B1](TC-015.md#us7542983b1) · [US9003162B2](TC-015.md#us9003162b2)
+
+**[TC-016 相对波束方向范围信令](TC-016.md#本案原件)**  
+包内 10 份　[EP3293890A1](TC-016.md#ep3293890a1) · [EP3422594B1](TC-016.md#ep3422594b1) · [EP3626176B1](TC-016.md#ep3626176b1) · [EP3989628A1](TC-016.md#ep3989628a1) · [EP4231541A1](TC-016.md#ep4231541a1) · [EP4280656A1](TC-016.md#ep4280656a1) · [EP4521655A1](TC-016.md#ep4521655a1) · [EP4568134A1](TC-016.md#ep4568134a1) · [EP4633048A1](TC-016.md#ep4633048a1) · [EP4654488A2](TC-016.md#ep4654488a2)
+
+**[TC-017 点云分组帧间预测译码](TC-017.md#本案原件)**  
+包内 6 份　[EP3553745A1](TC-017.md#ep3553745a1) · [EP4220561A1](TC-017.md#ep4220561a1) · [EP4395322A1](TC-017.md#ep4395322a1) · [EP4571649A1](TC-017.md#ep4571649a1) · [EP4593389A1](TC-017.md#ep4593389a1) · [US12175716B2](TC-017.md#us12175716b2)
+
+[回到下载入口](#对比专利原件下载) · [返回 17 案索引](README.md)
 
 ## 来源与使用
 
