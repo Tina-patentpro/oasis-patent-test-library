@@ -1,10 +1,10 @@
 # 17 案对比专利索引
 
-[按案号查找](#按案号查找) · [查看阶段目录](../stages/README.md) · [回首页](../README.md) · [下载正文 ZIP（R7.6）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.4/oasis-patent-test-library-v0.1.0-rc.4-r7.6.zip)
+[按案号查找](#按案号查找) · [查看阶段目录](../stages/README.md) · [回首页](../README.md) · [下载正文 ZIP（R8）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.5/oasis-patent-test-library-v0.1.0-rc.5-r8.zip)
 
 [下载 114 份原件 ZIP](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-prior-art-pdfs.zip) · [TC-014 两件单下](TC-014.md#本案原件) · [文件清单](PDF.md)
 
-按 **rc.4 · R7.6** 的阶段 03 定位。点方向判断可读对应文献，行号为 Markdown 源文件中的文献标题行。若本地阅读器不支持跳转，请打开同案阶段 03，先查方向编号，再在该方向内搜索文献号。
+按 **rc.5 · R8** 的阶段 03 定位。点方向判断可读对应文献，行号为 Markdown 源文件中的文献标题行。若本地阅读器不支持跳转，请打开同案阶段 03，先查方向编号，再在该方向内搜索文献号。
 
 [查看 rc.3 对应的原索引](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/e860e86f6dc8632056cfe7900ab0fcd7e6a2433e/prior-art/README.md)
 

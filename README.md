@@ -1,6 +1,6 @@
 # 绿洲专利案例测试集
 
-**[浏览 17 案的 14 阶段正文](stages/README.md)** · **[下载固定 ZIP（R7.6）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.4/oasis-patent-test-library-v0.1.0-rc.4-r7.6.zip)** · [本版对比专利索引](prior-art/README.md) · [练习题面与分案文书](cases/README.md)
+**[浏览 17 案的 15 阶段正文](stages/README.md)** · **[下载固定 ZIP（R8）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.5/oasis-patent-test-library-v0.1.0-rc.5-r8.zip)** · [本版对比专利索引](prior-art/README.md) · [练习题面与分案文书](cases/README.md)
 
 这套案例主要用于**校准专利撰写 AI 辅助系统**，也供**刚入行的专利代理师**练习。用同一份交底，检查每项技术限定有没有依据、哪些问题还要向发明人确认。
 
@@ -8,11 +8,11 @@
 - [代理师练习 · 独立写一条核对记录](#代理师练习)
 - [按主题选案例](#17-个案例) · [查对比专利](prior-art/README.md) · [另下专利 PDF](prior-art/PDF.md)
 
-**rc.4 · R7.6**　下载后解压，打开根目录的 `README.md`。题面与分案文书在 `cases/`，14 阶段正文在 `stages/`，对比专利索引在 `prior-art/`。专利 PDF 另行下载。校准时请记录整包版号、案号和所用阶段。
+**rc.5 · R8**　下载后解压，打开根目录的 `README.md`。题面与分案文书在 `cases/`，15 阶段正文在 `stages/`，对比专利索引在 `prior-art/`。专利 PDF 另行下载。校准时请记录整包版号、案号和所用阶段。
 
-为保留复审原件，ZIP 内目录沿用封包时的“本地候选”“尚未发布”字样。发布版本以 [rc.4 发布页](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.4)和校验值为准。
+**本次更新**　17 案各有 15 个阶段。第 15 阶段用文字说明拟图要表达的技术关系，区分参考图、候选图和待制图，不附图件。可从 [TC-001 附图说明](stages/TC-001/15-%E9%99%84%E5%9B%BE%E6%96%87%E5%AD%97%E8%AF%B4%E6%98%8E.md)试读，或查看 [rc.5 发布页](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.5)。
 
-如需复现旧版，可[下载 rc.3 正文 ZIP（R5）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-r5.zip)或[查看 rc.3 附件与校验值](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.3)
+复现前一版可[下载 rc.4 正文 ZIP（R7.6）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.4/oasis-patent-test-library-v0.1.0-rc.4-r7.6.zip)。如需复现旧版，可[下载 rc.3 正文 ZIP（R5）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-r5.zip)或[查看 rc.3 附件与校验值](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.3)
 
 ## 先做一案
 
@@ -67,13 +67,13 @@
 [结构与装配](#结构与装配) · [电气与控制](#电气与控制) · [工艺与材料](#工艺与材料)  
 [软件与通信](#软件与通信) · [文献核对](#文献核对) · [按案号查](cases/README.md)
 
-先读题面和交底，独立试写后再展开分案候选。复盘时，点「14 阶段」查看各阶段实际采用的稿件。技术待核、模拟意见和使用限制见各案目录。
+先读题面和交底，独立试写后再展开分案候选。复盘时，点「15 阶段」查看各阶段实际采用的稿件。技术待核、模拟意见和使用限制见各案目录。
 
 ### 结构与装配
 
 #### TC-001 第三轨受流系统自适应弓头
 
-[题面](cases/TC-001.md) · [交底](cases/TC-001/技术交底材料.md) · [14 阶段](stages/TC-001/README.md) · [对比专利](prior-art/TC-001.md)
+[题面](cases/TC-001.md) · [交底](cases/TC-001/技术交底材料.md) · [15 阶段](stages/TC-001/README.md) · [对比专利](prior-art/TC-001.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -87,13 +87,13 @@
 
 #### TC-002 电气配电盘锁定装置
 
-[题面](cases/TC-002.md) · [交底](cases/TC-002/技术交底材料.md) · [14 阶段](stages/TC-002/README.md) · [对比专利](prior-art/TC-002.md)
+[题面](cases/TC-002.md) · [交底](cases/TC-002/技术交底材料.md) · [15 阶段](stages/TC-002/README.md) · [对比专利](prior-art/TC-002.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
 
 **公开专利 CN114759436A**  
-用状态表写清两个锁定位置各限制哪个控制杆，再用权利要求和附图核对。
+用状态表写清两个锁定位置各限制哪个控制杆，再用权利要求和附图文字说明核对。
 
 [权利要求书](cases/TC-002/权利要求书-候选.md) · [说明书](cases/TC-002/说明书-候选.md) · [摘要](cases/TC-002/摘要-候选.md)
 
@@ -101,7 +101,7 @@
 
 #### TC-004 镜面辅助装配变速箱壳体
 
-[题面](cases/TC-004.md) · [交底](cases/TC-004/技术交底材料.md) · [14 阶段](stages/TC-004/README.md) · [对比专利](prior-art/TC-004.md)
+[题面](cases/TC-004.md) · [交底](cases/TC-004/技术交底材料.md) · [15 阶段](stages/TC-004/README.md) · [对比专利](prior-art/TC-004.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -115,7 +115,7 @@
 
 #### TC-005 电缆卡接地母线配合结构
 
-[题面](cases/TC-005.md) · [交底](cases/TC-005/技术交底材料.md) · [14 阶段](stages/TC-005/README.md) · [对比专利](prior-art/TC-005.md)
+[题面](cases/TC-005.md) · [交底](cases/TC-005/技术交底材料.md) · [15 阶段](stages/TC-005/README.md) · [对比专利](prior-art/TC-005.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -129,13 +129,13 @@
 
 #### TC-007 中介结构与半导体封装
 
-[题面](cases/TC-007.md) · [交底](cases/TC-007/技术交底材料.md) · [14 阶段](stages/TC-007/README.md) · [对比专利](prior-art/TC-007.md)
+[题面](cases/TC-007.md) · [交底](cases/TC-007/技术交底材料.md) · [15 阶段](stages/TC-007/README.md) · [对比专利](prior-art/TC-007.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
 
 **公开专利 CN116093053A**  
-对照剖面图和权利要求核实封装内的连接，区分中介结构与完整封装各自的限定。
+对照剖面说明和权利要求核实封装内的连接，区分中介结构与完整封装各自的限定。
 
 [权利要求书](cases/TC-007/权利要求书-候选.md) · [说明书](cases/TC-007/说明书-候选.md) · [摘要](cases/TC-007/摘要-候选.md)
 
@@ -147,7 +147,7 @@
 
 #### TC-006 电气连接柜供电与通信协同
 
-[题面](cases/TC-006.md) · [交底](cases/TC-006/技术交底材料.md) · [14 阶段](stages/TC-006/README.md) · [对比专利](prior-art/TC-006.md)
+[题面](cases/TC-006.md) · [交底](cases/TC-006/技术交底材料.md) · [15 阶段](stages/TC-006/README.md) · [对比专利](prior-art/TC-006.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -161,7 +161,7 @@
 
 #### TC-009 二次 PWM 调制与负载短路检测
 
-[题面](cases/TC-009.md) · [交底](cases/TC-009/技术交底材料.md) · [14 阶段](stages/TC-009/README.md) · [对比专利](prior-art/TC-009.md)
+[题面](cases/TC-009.md) · [交底](cases/TC-009/技术交底材料.md) · [15 阶段](stages/TC-009/README.md) · [对比专利](prior-art/TC-009.md)
 
 复盘用[阶段 12 承接稿](stages/TC-009/12-%E8%AF%B4%E6%98%8E%E4%B9%A6%E5%80%99%E9%80%89%E7%A8%BF.md)，对读用分案 R4 说明书。
 
@@ -177,7 +177,7 @@
 
 #### TC-010 电机控制中的补偿增益限幅
 
-[题面](cases/TC-010.md) · [交底](cases/TC-010/技术交底材料.md) · [14 阶段](stages/TC-010/README.md) · [对比专利](prior-art/TC-010.md)
+[题面](cases/TC-010.md) · [交底](cases/TC-010/技术交底材料.md) · [15 阶段](stages/TC-010/README.md) · [对比专利](prior-art/TC-010.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -195,7 +195,7 @@
 
 #### TC-008 缸孔喷镀覆膜与表面精加工
 
-[题面](cases/TC-008.md) · [交底](cases/TC-008/技术交底材料.md) · [14 阶段](stages/TC-008/README.md) · [对比专利](prior-art/TC-008.md)
+[题面](cases/TC-008.md) · [交底](cases/TC-008/技术交底材料.md) · [15 阶段](stages/TC-008/README.md) · [对比专利](prior-art/TC-008.md)
 
 复盘用[阶段 12 承接稿](stages/TC-008/12-%E8%AF%B4%E6%98%8E%E4%B9%A6%E5%80%99%E9%80%89%E7%A8%BF.md)，对读用分案 R4 说明书。
 
@@ -211,7 +211,7 @@
 
 #### TC-012 曲轴用非调质钢
 
-[题面](cases/TC-012.md) · [交底](cases/TC-012/技术交底材料.md) · [14 阶段](stages/TC-012/README.md) · [对比专利](prior-art/TC-012.md)
+[题面](cases/TC-012.md) · [交底](cases/TC-012/技术交底材料.md) · [15 阶段](stages/TC-012/README.md) · [对比专利](prior-art/TC-012.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -225,7 +225,7 @@
 
 #### TC-013 面内取向鳞片碳导热膜
 
-[题面](cases/TC-013.md) · [交底](cases/TC-013/技术交底材料.md) · [14 阶段](stages/TC-013/README.md) · [对比专利](prior-art/TC-013.md)
+[题面](cases/TC-013.md) · [交底](cases/TC-013/技术交底材料.md) · [15 阶段](stages/TC-013/README.md) · [对比专利](prior-art/TC-013.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -243,7 +243,7 @@
 
 #### TC-003 多终端离线学习进度同步
 
-[题面](cases/TC-003.md) · [交底](cases/TC-003/技术交底材料.md) · [14 阶段](stages/TC-003/README.md) · [对比专利](prior-art/TC-003.md)
+[题面](cases/TC-003.md) · [交底](cases/TC-003/技术交底材料.md) · [15 阶段](stages/TC-003/README.md) · [对比专利](prior-art/TC-003.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -257,7 +257,7 @@
 
 #### TC-014 双编码器语义增强上下文模型
 
-[题面](cases/TC-014.md) · [交底](cases/TC-014/技术交底材料.md) · [14 阶段](stages/TC-014/README.md) · [对比专利](prior-art/TC-014.md)
+[题面](cases/TC-014.md) · [交底](cases/TC-014/技术交底材料.md) · [15 阶段](stages/TC-014/README.md) · [对比专利](prior-art/TC-014.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -271,7 +271,7 @@
 
 #### TC-015 树索引兄弟叶节点局部压缩
 
-[题面](cases/TC-015.md) · [交底](cases/TC-015/技术交底材料.md) · [14 阶段](stages/TC-015/README.md) · [对比专利](prior-art/TC-015.md)
+[题面](cases/TC-015.md) · [交底](cases/TC-015/技术交底材料.md) · [15 阶段](stages/TC-015/README.md) · [对比专利](prior-art/TC-015.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -285,7 +285,7 @@
 
 #### TC-016 相对波束方向范围信令
 
-[题面](cases/TC-016.md) · [交底](cases/TC-016/技术交底材料.md) · [14 阶段](stages/TC-016/README.md) · [对比专利](prior-art/TC-016.md)
+[题面](cases/TC-016.md) · [交底](cases/TC-016/技术交底材料.md) · [15 阶段](stages/TC-016/README.md) · [对比专利](prior-art/TC-016.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -299,7 +299,7 @@
 
 #### TC-017 点云分组帧间预测译码
 
-[题面](cases/TC-017.md) · [交底](cases/TC-017/技术交底材料.md) · [14 阶段](stages/TC-017/README.md) · [对比专利](prior-art/TC-017.md)
+[题面](cases/TC-017.md) · [交底](cases/TC-017/技术交底材料.md) · [15 阶段](stages/TC-017/README.md) · [对比专利](prior-art/TC-017.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -317,7 +317,7 @@
 
 #### TC-011 医药化合物专利的文献核对
 
-[题面](cases/TC-011.md) · [交底](cases/TC-011/技术交底材料.md) · [14 阶段](stages/TC-011/README.md) · [对比专利](prior-art/TC-011.md)
+[题面](cases/TC-011.md) · [交底](cases/TC-011/技术交底材料.md) · [15 阶段](stages/TC-011/README.md) · [对比专利](prior-art/TC-011.md)
 
 <details>
 <summary>来源、选案理由与分案候选</summary>
@@ -339,7 +339,7 @@
 
 ## 来源和改动
 
-[历史发布 v0.1.0-rc.2](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.2) 收录题面和四类候选文书。本包承接 R6.4 的 17 案。题面、四类分案文书、全部阶段 03 和 TC-017 阶段 14 沿用原文。此次整理涉及阶段 02、04、05、08、09、10、13 和 TC-001 至 TC-016 的阶段 14，主要把旧稿中的表单字段、编稿说明和行号转为可读的判断、使用限制及同案定位。原技术判断、待核事项和各案版本关系继续适用。分案版号与整包版号分开理解。旧版 14 阶段正文见 [rc.3 固定版目录](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.3/stages/README.md)。阶段 07、12 各自的说明书和摘要分开提供。
+[历史发布 v0.1.0-rc.2](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.2) 收录题面和四类候选文书。本版以 [rc.4 的 14 阶段正文](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/v0.1.0-rc.4/stages/README.md)为基础，按各案现行稿提取技术内容。原有题面和四类分案文书保留供复现，最新阶段成果请读[分案目录](stages/README.md)。阶段 07、12 分别提供说明书和摘要。模拟意见、技术待核和未选方案仍按各案注明的范围理解。
 
 17 份题面沿用上一版完整原文，包括原出处。TC-002 的公开来源 W2 见公报 [0076]。TC-004 说明书 [0008] 的对照见原公报 [0069]–[0073]。其他公报的入口见各题面末尾。
 

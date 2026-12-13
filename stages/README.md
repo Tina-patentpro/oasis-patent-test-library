@@ -1,76 +1,76 @@
-# 17 案的 14 阶段正文
+# 17 案的 15 阶段正文
 
-[按主题选案](../README.md#17-个案例) · [题面与分案候选](../cases/README.md) · [下载固定 ZIP（R7.6）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.4/oasis-patent-test-library-v0.1.0-rc.4-r7.6.zip)
+[按主题选案](../README.md#17-个案例) · [题面与分案候选](../cases/README.md) · [下载固定 ZIP（R8）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.5/oasis-patent-test-library-v0.1.0-rc.5-r8.zip)
 
-本页收录 **rc.4 · R7.6**。检索结果见各案阶段 03，可按[对比专利索引](../prior-art/README.md)定位。 各案目录设有一条重点对读提示。首次使用可先看[版本和编号怎么读](#版本和编号怎么读)。
+本页收录 **rc.5 · R8**，共 255 个阶段、289 份正文。阶段 15 仅提供附图文字说明。检索结果见各案阶段 03，可按[对比专利索引](../prior-art/README.md)定位。 各案目录设有一条重点对读提示。首次使用可先看[版本和编号怎么读](#版本和编号怎么读)。
 
-校准专利撰写 AI 或练习撰写时，点「14 阶段」查看该案实际承接的版本。阶段 07、12 的说明书与摘要分开提供。TC-008、TC-009 的分案 R4 说明书另供对读。
+校准专利撰写 AI 或练习撰写时，点「15 阶段」查看该案实际承接的版本。阶段 07、12 的说明书与摘要分开提供。TC-008、TC-009 的分案 R4 说明书另供对读。
 
 > **怎样看样例状态**　样例可供练习，仍可能未达到原正式稿目标。16 案在阶段 12 标有 FAIL。TC-011 保留受限样稿等单独说明。请逐案查看技术待核、模拟意见和使用限制。
 
 **TC-001 第三轨受流系统自适应弓头**  
-[题面](../cases/TC-001.md) · [交底](../cases/TC-001/技术交底材料.md) · [14 阶段](../stages/TC-001/README.md) · [对比专利](../prior-art/TC-001.md)
+[题面](../cases/TC-001.md) · [交底](../cases/TC-001/技术交底材料.md) · [15 阶段](../stages/TC-001/README.md) · [对比专利](../prior-art/TC-001.md)
 
 **TC-002 电气配电盘锁定装置**  
-[题面](../cases/TC-002.md) · [交底](../cases/TC-002/技术交底材料.md) · [14 阶段](../stages/TC-002/README.md) · [对比专利](../prior-art/TC-002.md)
+[题面](../cases/TC-002.md) · [交底](../cases/TC-002/技术交底材料.md) · [15 阶段](../stages/TC-002/README.md) · [对比专利](../prior-art/TC-002.md)
 
 **TC-003 多终端离线学习进度同步**  
-[题面](../cases/TC-003.md) · [交底](../cases/TC-003/技术交底材料.md) · [14 阶段](../stages/TC-003/README.md) · [对比专利](../prior-art/TC-003.md)
+[题面](../cases/TC-003.md) · [交底](../cases/TC-003/技术交底材料.md) · [15 阶段](../stages/TC-003/README.md) · [对比专利](../prior-art/TC-003.md)
 
 **TC-004 镜面辅助装配变速箱壳体**  
-[题面](../cases/TC-004.md) · [交底](../cases/TC-004/技术交底材料.md) · [14 阶段](../stages/TC-004/README.md) · [对比专利](../prior-art/TC-004.md)
+[题面](../cases/TC-004.md) · [交底](../cases/TC-004/技术交底材料.md) · [15 阶段](../stages/TC-004/README.md) · [对比专利](../prior-art/TC-004.md)
 
 **TC-005 电缆卡接地母线配合结构**  
-[题面](../cases/TC-005.md) · [交底](../cases/TC-005/技术交底材料.md) · [14 阶段](../stages/TC-005/README.md) · [对比专利](../prior-art/TC-005.md)
+[题面](../cases/TC-005.md) · [交底](../cases/TC-005/技术交底材料.md) · [15 阶段](../stages/TC-005/README.md) · [对比专利](../prior-art/TC-005.md)
 
-[返回目录开头](#17-案的-14-阶段正文)
+[返回目录开头](#17-案的-15-阶段正文)
 
 **TC-006 电气连接柜供电与通信协同**  
-[题面](../cases/TC-006.md) · [交底](../cases/TC-006/技术交底材料.md) · [14 阶段](../stages/TC-006/README.md) · [对比专利](../prior-art/TC-006.md)
+[题面](../cases/TC-006.md) · [交底](../cases/TC-006/技术交底材料.md) · [15 阶段](../stages/TC-006/README.md) · [对比专利](../prior-art/TC-006.md)
 
 **TC-007 中介结构与半导体封装**  
-[题面](../cases/TC-007.md) · [交底](../cases/TC-007/技术交底材料.md) · [14 阶段](../stages/TC-007/README.md) · [对比专利](../prior-art/TC-007.md)
+[题面](../cases/TC-007.md) · [交底](../cases/TC-007/技术交底材料.md) · [15 阶段](../stages/TC-007/README.md) · [对比专利](../prior-art/TC-007.md)
 
 **TC-008 缸孔喷镀覆膜与表面精加工**  
-[题面](../cases/TC-008.md) · [交底](../cases/TC-008/技术交底材料.md) · [14 阶段](../stages/TC-008/README.md) · [对比专利](../prior-art/TC-008.md)
+[题面](../cases/TC-008.md) · [交底](../cases/TC-008/技术交底材料.md) · [15 阶段](../stages/TC-008/README.md) · [对比专利](../prior-art/TC-008.md)
 
 **TC-009 二次 PWM 调制与负载短路检测**  
-[题面](../cases/TC-009.md) · [交底](../cases/TC-009/技术交底材料.md) · [14 阶段](../stages/TC-009/README.md) · [对比专利](../prior-art/TC-009.md)
+[题面](../cases/TC-009.md) · [交底](../cases/TC-009/技术交底材料.md) · [15 阶段](../stages/TC-009/README.md) · [对比专利](../prior-art/TC-009.md)
 
 **TC-010 电机控制中的补偿增益限幅**  
-[题面](../cases/TC-010.md) · [交底](../cases/TC-010/技术交底材料.md) · [14 阶段](../stages/TC-010/README.md) · [对比专利](../prior-art/TC-010.md)
+[题面](../cases/TC-010.md) · [交底](../cases/TC-010/技术交底材料.md) · [15 阶段](../stages/TC-010/README.md) · [对比专利](../prior-art/TC-010.md)
 
-[返回目录开头](#17-案的-14-阶段正文)
+[返回目录开头](#17-案的-15-阶段正文)
 
 **TC-011 医药化合物专利的文献核对**  
-[题面](../cases/TC-011.md) · [交底](../cases/TC-011/技术交底材料.md) · [14 阶段](../stages/TC-011/README.md) · [对比专利](../prior-art/TC-011.md)
+[题面](../cases/TC-011.md) · [交底](../cases/TC-011/技术交底材料.md) · [15 阶段](../stages/TC-011/README.md) · [对比专利](../prior-art/TC-011.md)
 
 **TC-012 曲轴用非调质钢**  
-[题面](../cases/TC-012.md) · [交底](../cases/TC-012/技术交底材料.md) · [14 阶段](../stages/TC-012/README.md) · [对比专利](../prior-art/TC-012.md)
+[题面](../cases/TC-012.md) · [交底](../cases/TC-012/技术交底材料.md) · [15 阶段](../stages/TC-012/README.md) · [对比专利](../prior-art/TC-012.md)
 
 **TC-013 面内取向鳞片碳导热膜**  
-[题面](../cases/TC-013.md) · [交底](../cases/TC-013/技术交底材料.md) · [14 阶段](../stages/TC-013/README.md) · [对比专利](../prior-art/TC-013.md)
+[题面](../cases/TC-013.md) · [交底](../cases/TC-013/技术交底材料.md) · [15 阶段](../stages/TC-013/README.md) · [对比专利](../prior-art/TC-013.md)
 
 **TC-014 双编码器语义增强上下文模型**  
-[题面](../cases/TC-014.md) · [交底](../cases/TC-014/技术交底材料.md) · [14 阶段](../stages/TC-014/README.md) · [对比专利](../prior-art/TC-014.md)
+[题面](../cases/TC-014.md) · [交底](../cases/TC-014/技术交底材料.md) · [15 阶段](../stages/TC-014/README.md) · [对比专利](../prior-art/TC-014.md)
 
 **TC-015 树索引兄弟叶节点局部压缩**  
-[题面](../cases/TC-015.md) · [交底](../cases/TC-015/技术交底材料.md) · [14 阶段](../stages/TC-015/README.md) · [对比专利](../prior-art/TC-015.md)
+[题面](../cases/TC-015.md) · [交底](../cases/TC-015/技术交底材料.md) · [15 阶段](../stages/TC-015/README.md) · [对比专利](../prior-art/TC-015.md)
 
-[返回目录开头](#17-案的-14-阶段正文)
+[返回目录开头](#17-案的-15-阶段正文)
 
 **TC-016 相对波束方向范围信令**  
-[题面](../cases/TC-016.md) · [交底](../cases/TC-016/技术交底材料.md) · [14 阶段](../stages/TC-016/README.md) · [对比专利](../prior-art/TC-016.md)
+[题面](../cases/TC-016.md) · [交底](../cases/TC-016/技术交底材料.md) · [15 阶段](../stages/TC-016/README.md) · [对比专利](../prior-art/TC-016.md)
 
 **TC-017 点云分组帧间预测译码**  
-[题面](../cases/TC-017.md) · [交底](../cases/TC-017/技术交底材料.md) · [14 阶段](../stages/TC-017/README.md) · [对比专利](../prior-art/TC-017.md)
+[题面](../cases/TC-017.md) · [交底](../cases/TC-017/技术交底材料.md) · [15 阶段](../stages/TC-017/README.md) · [对比专利](../prior-art/TC-017.md)
 
 ## 版本和编号怎么读
 
-- **先分清版本。** 整包 R7.6 承接 R6.4。各案的 V、R 编号沿用当时的文稿和技术判断。同一编号在另一案或另一阶段可能另有所指。阶段 14 中的“冻结 4-12”指当时用作比较依据的阶段 12 文本。
+- **先分清版本。** 整包 R8 承接 R7.6。各案的 V、R 编号沿用当时的文稿和技术判断。同一编号在另一案或另一阶段可能另有所指。阶段 14 中的“冻结 4-12”指当时用作比较依据的阶段 12 文本。
 - **按问题回查。** 阶段 09 提出撰写计划，阶段 10 列出问题（Q、FQ）及满足条件后才可采用的改稿建议（CI）。W 指所列风险或待核事项。T1 至 T3 对应技术问题、要素和效果。T4、T5、T6 分别涉及支持关系、创造性分析和修改依据。“尚未形成”限于记载该状态的时点。阶段 05 的 Q1 至 Q4 是本阶段交底的待核事项，编号只在本阶段内使用。
-- **按同案定位。** 例如 F12、F26、F27、F38、F39、F310、F411、F412 作为阶段简称时，依次对应 02、06、07、08、09、10、11、12。特征列中的 F 编号仍按各表解释。方括号中的四位数字通常是说明书段号。未带链接的 L 行号沿用所引资料坐标，不是当前文件的行号。
-- **分别看证据和接受状态。** 模型补充（model_completed）、推导（reasoned_inference）和待验证假设（hypothesis_to_verify）都需要相应证据。source_fact 仅表示来源有记载。FAIL 指对应目标未通过，PWC 指有保留的结论，UNKNOWN 或 NOT_PROVEN 仍属未知或未证。后续局部修正和受限接受只在注明的范围内生效。
+- **按同案定位。**编号须结合本阶段的对象解释。方括号中的四位数字通常是说明书段号。未带链接的 L 行号沿用所引资料坐标，不是当前文件的行号。
+- **分别看证据和接受状态。** 模型补充、推导和待验证假设都需要相应证据。来源记载仅表示在所引材料中可以找到。FAIL 指对应目标未通过，PWC 指有保留的结论，UNKNOWN 或 NOT_PROVEN 仍属未知或未证。后续局部修正和受限接受只在注明的范围内生效。
 
 涉及原案的本地试作、内部使用等限制，指当时的原案资料及用途。本包使用说明见[总目录](../README.md)。
 
