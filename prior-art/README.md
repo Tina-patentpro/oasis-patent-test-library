@@ -1,16 +1,16 @@
 # 17 案对比专利索引
 
-[按案号查找](#按案号查找) · [查看阶段目录](../stages/README.md) · [回首页](../README.md) · [下载正文 ZIP（R8）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.5/oasis-patent-test-library-v0.1.0-rc.5-r8.zip)
+[按案号查找](#按案号查找) · [查看阶段目录](../stages/README.md) · [回首页](../README.md) · [下载正文 ZIP（R8.1）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.6/oasis-patent-test-library-v0.1.0-rc.6-r8.1.zip)
 
 [下载 114 份原件 ZIP](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-prior-art-pdfs.zip) · [TC-014 两件单下](TC-014.md#本案原件) · [文件清单](PDF.md)
 
-按 **rc.5 · R8** 的阶段 03 定位。点方向判断可读对应文献，行号为 Markdown 源文件中的文献标题行。若本地阅读器不支持跳转，请打开同案阶段 03，先查方向编号，再在该方向内搜索文献号。
+按 **rc.6 · R8.1** 的阶段 03 定位。点方向判断可读对应文献，行号为 Markdown 源文件中的文献标题行。若本地阅读器不支持跳转，请打开同案阶段 03，先查方向编号，再在该方向内搜索文献号。
 
 [查看 rc.3 对应的原索引](https://github.com/Tina-patentpro/oasis-patent-test-library/blob/e860e86f6dc8632056cfe7900ab0fcd7e6a2433e/prior-art/README.md)
 
 17 案共 **1,196** 条案例与号码的对应记录。US8242399B2 在 TC-002、TC-004 各出现一次，跨案去重后为 **1,195** 个公开或公告号。不同公告版本分别列出。一个号码可能对应多个检索方向，共 **1,313** 条方向判断。
 
-「入选」按本案至少一个方向入选计数。原件列出目前可下载的 PDF。116 份原件中，有 16 份在原检索时因未取得明确摘要或未能核清摘要范围，仍列为“无法判断 · 待补证据未选”。补收 PDF 不改变原检索结论或当时的阅读范围。
+「入选」按本案至少一个方向入选计数。原件列出目前可下载的 PDF。116 份原件中，有 16 份在原检索时因未取得明确摘要或未能核清摘要范围，当时列为“无法判断 · 待补证据未选”。TC-016 中两条现已补充摘要比对，见[本案索引](TC-016.md)。补收 PDF 不改变原检索结论或当时的阅读范围。
 
 ## 按案号查找
 

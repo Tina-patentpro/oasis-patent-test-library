@@ -1,6 +1,6 @@
 # 绿洲专利案例测试集
 
-**[浏览 17 案的 15 阶段正文](stages/README.md)** · **[下载固定 ZIP（R8）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.5/oasis-patent-test-library-v0.1.0-rc.5-r8.zip)** · [本版对比专利索引](prior-art/README.md) · [练习题面与分案文书](cases/README.md)
+**[浏览 17 案的 15 阶段正文](stages/README.md)** · **[下载固定 ZIP（R8.1）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.6/oasis-patent-test-library-v0.1.0-rc.6-r8.1.zip)** · [本版对比专利索引](prior-art/README.md) · [练习题面与分案文书](cases/README.md)
 
 这套案例主要用于**校准专利撰写 AI 辅助系统**，也供**刚入行的专利代理师**练习。用同一份交底，检查每项技术限定有没有依据、哪些问题还要向发明人确认。
 
@@ -8,11 +8,11 @@
 - [代理师练习 · 独立写一条核对记录](#代理师练习)
 - [按主题选案例](#17-个案例) · [查对比专利](prior-art/README.md) · [另下专利 PDF](prior-art/PDF.md)
 
-**rc.5 · R8**　下载后解压，打开根目录的 `README.md`。题面与分案文书在 `cases/`，15 阶段正文在 `stages/`，对比专利索引在 `prior-art/`。专利 PDF 另行下载。校准时请记录整包版号、案号和所用阶段。
+**rc.6 · R8.1**　下载后解压，打开根目录的 `README.md`。题面与分案文书在 `cases/`，15 阶段正文在 `stages/`，对比专利索引在 `prior-art/`。专利 PDF 另行下载。校准时请记录整包版号、案号和所用阶段。
 
-**本次更新**　17 案各有 15 个阶段。第 15 阶段用文字说明拟图要表达的技术关系，区分参考图、候选图和待制图，不附图件。可从 [TC-001 附图说明](stages/TC-001/15-%E9%99%84%E5%9B%BE%E6%96%87%E5%AD%97%E8%AF%B4%E6%98%8E.md)试读，或查看 [rc.5 发布页](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.5)。
+**本次更新**　补充 TC-002、TC-003 的文献核对范围，区分候选图与正式图件。17 案各有 15 个阶段。第 15 阶段用文字说明拟图要表达的技术关系，区分参考图、候选图和待制图，不附图件。可从 [TC-001 附图说明](stages/TC-001/15-%E9%99%84%E5%9B%BE%E6%96%87%E5%AD%97%E8%AF%B4%E6%98%8E.md)试读，或查看 [rc.6 发布页](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.6)。
 
-复现前一版可[下载 rc.4 正文 ZIP（R7.6）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.4/oasis-patent-test-library-v0.1.0-rc.4-r7.6.zip)。如需复现旧版，可[下载 rc.3 正文 ZIP（R5）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-r5.zip)或[查看 rc.3 附件与校验值](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.3)
+复现 14 阶段版可[下载 rc.4 正文 ZIP（R7.6）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.4/oasis-patent-test-library-v0.1.0-rc.4-r7.6.zip)。如需复现旧版，可[下载 rc.3 正文 ZIP（R5）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.3/oasis-patent-test-library-v0.1.0-rc.3-r5.zip)或[查看 rc.3 附件与校验值](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/tag/v0.1.0-rc.3)
 
 ## 先做一案
 

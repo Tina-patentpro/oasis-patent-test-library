@@ -101,4 +101,4 @@
 [题面](../cases/TC-017.md) · [交底](../cases/TC-017/技术交底材料.md) · [15 阶段](../stages/TC-017/README.md) · [对比专利](../prior-art/TC-017.md)  
 分案候选　[权利要求书](../cases/TC-017/权利要求书-候选.md) · [说明书](../cases/TC-017/说明书-候选.md) · [摘要](../cases/TC-017/摘要-候选.md)
 
-[回首页](../README.md) · [按主题选案](../README.md#17-个案例) · [下载固定 ZIP（R8）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.5/oasis-patent-test-library-v0.1.0-rc.5-r8.zip)
+[回首页](../README.md) · [按主题选案](../README.md#17-个案例) · [下载固定 ZIP（R8.1）](https://github.com/Tina-patentpro/oasis-patent-test-library/releases/download/v0.1.0-rc.6/oasis-patent-test-library-v0.1.0-rc.6-r8.1.zip)
